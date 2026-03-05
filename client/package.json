@@ -7,8 +7,8 @@
   "private": true,
   "license": "UNLICENSED",
   "scripts": {
-    "start:dev": "vite",
-    "build": "tsc && vite build",
+    "start:dev": "node init && vite",
+    "build": "node init && tsc && vite build",
     "lint": "eslint ./src --ext ts,tsx",
     "preview": "vite preview"
   },

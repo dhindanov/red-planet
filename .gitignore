@@ -4,13 +4,10 @@ Thumbs.db
 *.swp
 
 # Environment variables
-.env
-.env.*
 !.env.example
 
 # IDE files
 /.idea
-.vscode/*
 !.vscode/settings.json
 !.vscode/launch.json
 
@@ -24,9 +21,12 @@ Thumbs.db
 # All projects
 **/node_modules
 **/dist
-**/.env
 **/*.log
 **/coverage
 
 /test/ctrf
 /test/junit
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
